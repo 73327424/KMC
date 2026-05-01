@@ -1,0 +1,969 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AbortConversion" xml:space="preserve">
+    <value>中止预览/转换</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="ACFUWSTC" xml:space="preserve">
+    <value>启动转换器时自动检查更新</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="ActionsStrip" xml:space="preserve">
+    <value>操作</value>
+    <comment>The "Actions" menu.</comment>
+  </data>
+  <data name="ASAR" xml:space="preserve">
+    <value>渲染完成后关闭计算机</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="ChangeLanguage" xml:space="preserve">
+    <value>更改语言</value>
+    <comment>Change the UI language.</comment>
+  </data>
+  <data name="ClearList" xml:space="preserve">
+    <value>清空 MIDI 列表</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="CMLAR" xml:space="preserve">
+    <value>渲染完成后清空 MIDI 列表</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="CSFFS" xml:space="preserve">
+    <value>启用转换状态声音提示</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="Exit" xml:space="preserve">
+    <value>退出</value>
+    <comment>Well, close KMC?</comment>
+  </data>
+  <data name="HelpStrip" xml:space="preserve">
+    <value>帮助</value>
+    <comment>The "Help" menu.</comment>
+  </data>
+  <data name="IATP" xml:space="preserve">
+    <value>关于程序</value>
+    <comment>Shows the information about KMC.</comment>
+  </data>
+  <data name="ImportMIDIs" xml:space="preserve">
+    <value>导入 MIDI</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="JKSUS" xml:space="preserve">
+    <value>加入 Kep 的软件更新服务器</value>
+    <comment>It lets you join KSUS on Discord.</comment>
+  </data>
+  <data name="KK99GP" xml:space="preserve">
+    <value>KaleidonKep99 的 GitHub 页面</value>
+    <comment>Shows the user my official GitHub page!</comment>
+  </data>
+  <data name="KK99YTC" xml:space="preserve">
+    <value>KaleidonKep99 的 YouTube 频道</value>
+    <comment>Shows the user my official YouTube page!</comment>
+  </data>
+  <data name="OpenSettings" xml:space="preserve">
+    <value>打开设置</value>
+    <comment>Open the preview/conversion settings.</comment>
+  </data>
+  <data name="OpenSFVSTManager" xml:space="preserve">
+    <value>打开音源/VST 管理器</value>
+    <comment>Open the SoundFonts and VST effects manager.</comment>
+  </data>
+  <data name="OptionsStrip" xml:space="preserve">
+    <value>选项</value>
+    <comment>The "Options" menu.</comment>
+  </data>
+  <data name="PreviewFiles" xml:space="preserve">
+    <value>预览 MIDI</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="RemoveMIDIs" xml:space="preserve">
+    <value>移除 MIDI</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="RenderMode" xml:space="preserve">
+    <value>渲染模式</value>
+    <comment>The "Render mode" menu.</comment>
+  </data>
+  <data name="RenderTo" xml:space="preserve">
+    <value>渲染为</value>
+    <comment>Render to what? WAV? OGG? Your choice..</comment>
+  </data>
+  <data name="SCPIOTL" xml:space="preserve">
+    <value>显示转换进度而非剩余时间</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="STDWD" xml:space="preserve">
+    <value>通过捐赠支持开发者</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="Volume" xml:space="preserve">
+    <value>音量</value>
+    <comment>The volume label on the main window.</comment>
+  </data>
+  <data name="ActiveVoices" xml:space="preserve">
+    <value>复音数</value>
+    <comment>The amount of voices that are current active in the stream.</comment>
+  </data>
+  <data name="AverageLevel" xml:space="preserve">
+    <value>平均值</value>
+    <comment>The average level of the current stream.</comment>
+  </data>
+  <data name="ConnectionErrorDesc" xml:space="preserve">
+    <value>转换器无法连接到 GitHub 服务器。
+
+请检查您的网络连接，或联系您的系统管理员或网络服务提供商。
+
+按"确定"继续并打开转换器窗口。</value>
+    <comment>GitHub did a goof.</comment>
+  </data>
+  <data name="ConnectionErrorTitle" xml:space="preserve">
+    <value>连接错误</value>
+    <comment>Error 404.</comment>
+  </data>
+  <data name="DonateText" xml:space="preserve">
+    <value>这个项目不能仅靠下载来维持。
+
+我将无法永远保持这个程序的更新，这就是为什么您的小额捐赠可以帮助我改进其功能，也可以帮助我改进工作设备。
+
+捐赠是可选的，如果您不想再看到此对话框，只需单击"不再显示"。您仍然可以通过导航到"帮助 &gt; 通过捐赠帮助开发者"进行捐赠。
+
+预先感谢。</value>
+    <comment>Donation text.</comment>
+  </data>
+  <data name="DontShowAnymore" xml:space="preserve">
+    <value>我不感兴趣</value>
+    <comment>You're not interested. You're a bad person.</comment>
+  </data>
+  <data name="FatalError" xml:space="preserve">
+    <value>致命错误</value>
+    <comment>Heart attack.</comment>
+  </data>
+  <data name="FatalErrorHandler" xml:space="preserve">
+    <value>Keppy 的 MIDI 转换器执行期间发生致命错误！
+应用程序需要关闭。
+其他信息：</value>
+    <comment>The text of the error handler, after a fatal error.</comment>
+  </data>
+  <data name="IdleMessage" xml:space="preserve">
+    <value>等待用户命令。
+选择一个 MIDI，加载一些音源，然后开始转换/播放过程！</value>
+    <comment>Idle message.</comment>
+  </data>
+  <data name="KeepAliveProject" xml:space="preserve">
+    <value>捐赠以保持项目活力</value>
+    <comment>Please do... :(</comment>
+  </data>
+  <data name="MoveDown" xml:space="preserve">
+    <value>下移（一项）</value>
+    <comment>Move one item down at the time.</comment>
+  </data>
+  <data name="MoveUp" xml:space="preserve">
+    <value>上移（一项）</value>
+    <comment>Move one item up at the time.</comment>
+  </data>
+  <data name="NonFatalErrorHandler" xml:space="preserve">
+    <value>应用程序执行期间出现问题。
+
+其他信息：</value>
+    <comment>The text of the error handler, after a non fatal error.</comment>
+  </data>
+  <data name="NoUpdatesFound" xml:space="preserve">
+    <value>{0} {1} 已经是最新的。
+
+单击"确定"关闭此对话框。</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="NoUpdatesFoundTitle" xml:space="preserve">
+    <value>未发现 {0} {1} 的更新</value>
+    <comment>Title for NoUpdatesFound.</comment>
+  </data>
+  <data name="OKBtn" xml:space="preserve">
+    <value>确定</value>
+    <comment>k.</comment>
+  </data>
+  <data name="PeakLevel" xml:space="preserve">
+    <value>峰值</value>
+    <comment>The peak level of the current stream.</comment>
+  </data>
+  <data name="RightClickCopyNotice" xml:space="preserve">
+    <value>在窗口中的任意位置右键单击以复制消息。</value>
+    <comment>UNDERSTAND?</comment>
+  </data>
+  <data name="RMS" xml:space="preserve">
+    <value>均方根</value>
+    <comment>The root mean square of the current stream.</comment>
+  </data>
+  <data name="ShowMeNext" xml:space="preserve">
+    <value>一个月后提醒我</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="SortName" xml:space="preserve">
+    <value>按名称排序</value>
+    <comment>Sort all the MIDIs by name.</comment>
+  </data>
+  <data name="UpdateFound" xml:space="preserve">
+    <value>发现 {0} {1} 的新更新。
+
+已安装版本：{2}
+在线版本：{3}
+
+您想现在更新吗？
+如果选择"是"，转换器将自动关闭。
+
+您可以通过"选项 &gt; 启动转换器时自动检查更新"禁用自动更新检查。)</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="UpdateFoundTitle" xml:space="preserve">
+    <value>发现新版本的 {0} {1}</value>
+    <comment>Title for the UpdateFound translation.</comment>
+  </data>
+  <data name="NoAffectPreview" xml:space="preserve">
+    <value>不影响预览</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="RealTimeSim" xml:space="preserve">
+    <value>实时模拟</value>
+    <comment>Simulates a real-time playback, when rendering.</comment>
+  </data>
+  <data name="RenderStandard" xml:space="preserve">
+    <value>标准</value>
+    <comment>Uses the standard rendering method.</comment>
+  </data>
+  <data name="CFU" xml:space="preserve">
+    <value>检查更新</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="CompilerDate" xml:space="preserve">
+    <value>编译于：</value>
+    <comment>It shows when this release got compiled.</comment>
+  </data>
+  <data name="ConverterInfo" xml:space="preserve">
+    <value>关于此构建的信息</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="CTC" xml:space="preserve">
+    <value>复制到剪贴板</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="HowManyTimesAdd" xml:space="preserve">
+    <value>您想添加此 MIDI 多少次？
+
+{0}</value>
+    <comment>How many times you want to add {0}, where {0} is the MIDI.</comment>
+  </data>
+  <data name="IgnoreSize" xml:space="preserve">
+    <value>转换器将忽略 MIDI 的大小，无论如何都会获取其完整信息。</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="Information" xml:space="preserve">
+    <value>信息</value>
+    <comment>Information?</comment>
+  </data>
+  <data name="InvalidMIDIFile" xml:space="preserve">
+    <value>{0} 不是有效的 MIDI 文件！
+
+请选择有效的 MIDI 文件，然后重试。</value>
+    <comment>The MIDI is invalid.</comment>
+  </data>
+  <data name="MIDIFile" xml:space="preserve">
+    <value>文件</value>
+    <comment>The full path of the MIDI.</comment>
+  </data>
+  <data name="MIDILength" xml:space="preserve">
+    <value>长度</value>
+    <comment>The length (Time) of the MIDI.</comment>
+  </data>
+  <data name="MIDINotes" xml:space="preserve">
+    <value>音符</value>
+    <comment>How many notes are present in the MIDI.</comment>
+  </data>
+  <data name="MIDISize" xml:space="preserve">
+    <value>大小</value>
+    <comment>Size of the MIDI.</comment>
+  </data>
+  <data name="RevisionLabel" xml:space="preserve">
+    <value>{0}（修订版 {1}）</value>
+    <comment>{0} is the version of the library, {1} is the revision number.</comment>
+  </data>
+  <data name="SourceCodeText" xml:space="preserve">
+    <value>单击此处打开官方 GitHub 存储库</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="TaCI" xml:space="preserve">
+    <value>Keppy 的 MIDI 转换器 {0}
+Copyright Ⓒ Riccardo Loi 2013-{1}
+
+翻译者：{2}</value>
+    <comment>Information text in the "Information about the converter" window.</comment>
+  </data>
+  <data name="Version" xml:space="preserve">
+    <value>{0} 版本：</value>
+    <comment>Version number of {0}, where {0} stands for the item. (E.g. "BASSMIDI version")</comment>
+  </data>
+  <data name="VersionConverter" xml:space="preserve">
+    <value>转换器</value>
+    <comment>To be used with "Version".</comment>
+  </data>
+  <data name="W10VerRev" xml:space="preserve">
+    <value>版本 {0}（修订版 {1}）</value>
+    <comment>Windows 10's version and revision format</comment>
+  </data>
+  <data name="WindowsBuild" xml:space="preserve">
+    <value>发布构建：</value>
+    <comment>Shows the user the build number of his Windows installation.</comment>
+  </data>
+  <data name="WindowsInstallInfo" xml:space="preserve">
+    <value>关于 Windows 的信息</value>
+    <comment>Title of the groupbox.</comment>
+  </data>
+  <data name="WindowsName" xml:space="preserve">
+    <value>发布名称：</value>
+    <comment>Shows the user the release name of his Windows installation.</comment>
+  </data>
+  <data name="NoEnoughMemoryMIDIInfo" xml:space="preserve">
+    <value>没有足够的内存来获取此 MIDI 的信息：
+{0}</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="AboutSFZFormatText" xml:space="preserve">
+    <value>此程序符合"SFZ 1.0 格式"，部分符合"SFZ 2.0 格式"。
+
+您想访问"非官方 SFZ 格式信息"网站吗？</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="AboutSFZFormatTitle" xml:space="preserve">
+    <value>关于 SFZ 格式</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="AboutVSTSupportText" xml:space="preserve">
+    <value>此程序支持 VST DSP。
+
+Virtual Studio Technology (VST) 是 Steinberg Media Technologies 的软件接口和技术。
+Copyright ©2006 Steinberg Media Technologies.
+All Rights Reserved.</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="AboutVSTSupportTitle" xml:space="preserve">
+    <value>关于 Virtual Studio Technology 接口</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="AdvSettingsTitle" xml:space="preserve">
+    <value>高级设置</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="AudioFreq" xml:space="preserve">
+    <value>音频频率：</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="Bitrate" xml:space="preserve">
+    <value>比特率</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="ClearSoundfontList" xml:space="preserve">
+    <value>清空音源列表</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="ConstantBitrate" xml:space="preserve">
+    <value>强制恒定比特率</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="ConverterIsBusyAlready" xml:space="preserve">
+    <value>等待先前的转换/预览完成！</value>
+    <comment>The thread is already busy previewing/converting another MIDI.</comment>
+  </data>
+  <data name="ConvStatusFasterNew" xml:space="preserve">
+    <value>已转换 {0}MB 原始数据。（{1}）
+预计剩余时间：{2} - 已用时间：{3}
+渲染时间：{4}%（约快 {5} 倍）</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="ConvStatusFasterOld" xml:space="preserve">
+    <value>已转换 {0}MB 原始数据。（{1}）
+当前位置：{2} - {3}
+渲染时间：{4}%（约快 {5} 倍）</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="ConvStatusNormalNew" xml:space="preserve">
+    <value>已转换 {0}MB 原始数据。（{1}）
+预计剩余时间：{2} - 已用时间：{3}
+渲染时间：{4}%</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="ConvStatusNormalOld" xml:space="preserve">
+    <value>已转换 {0}MB 原始数据。（{1}）
+当前位置：{2} - {3}
+渲染时间：{4}%</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="ConvStatusSlowerNew" xml:space="preserve">
+    <value>已转换 {0}MB 原始数据。（{1}）
+预计剩余时间：{2} - 已用时间：{3}
+渲染时间：{4}%（约慢 {5} 倍）</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="ConvStatusSlowerOld" xml:space="preserve">
+    <value>已转换 {0}MB 原始数据。（{1}）
+当前位置：{2} - {3}
+渲染时间：{4}%（约慢 {5} 倍）</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="DisableEffects" xml:space="preserve">
+    <value>禁用音效</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="DSPSettings" xml:space="preserve">
+    <value>DSP 设置：</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="ExportMIDIWindow" xml:space="preserve">
+    <value>选择转换过程的文件夹</value>
+    <comment>Where do you want to export the files?</comment>
+  </data>
+  <data name="ImportMIDIWindow" xml:space="preserve">
+    <value>选择要导入的 MIDI...</value>
+    <comment>Which files do you want to import?</comment>
+  </data>
+  <data name="ImportSoundfontBtn" xml:space="preserve">
+    <value>导入音源</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="MIDIFiles" xml:space="preserve">
+    <value>MIDI 文件</value>
+    <comment>Used for the "MIDIImport" OpenFileDialog function.</comment>
+  </data>
+  <data name="MoveDownSF" xml:space="preserve">
+    <value>下移 ▼</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="MoveUpSF" xml:space="preserve">
+    <value>上移 ▲</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="NoteOff1" xml:space="preserve">
+    <value>在音符关闭事件时仅释放最旧的音符实例。</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="OverrideTempo" xml:space="preserve">
+    <value>覆盖 MIDI 速度</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="PlaybackStatusNormal" xml:space="preserve">
+    <value>已播放 MIDI 的 {0}。
+位置：{1} - {2}
+音符：{3} - {4}
+播放速度：正常</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="PlaybackText" xml:space="preserve">
+    <value>{0} | 播放 {1}...</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="RealTimeFramerate" xml:space="preserve">
+    <value>实时帧率：</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="RemoveSoundfontBtn" xml:space="preserve">
+    <value>移除音源</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="StreamSettings" xml:space="preserve">
+    <value>流设置</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="SkipVSTSettings" xml:space="preserve">
+    <value>转换器将不会显示 VST 设置。</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="SoundfontDialogMessage" xml:space="preserve">
+    <value>一次最多可使用 1,000 个音源来转换您的 MIDI。
+最后一个音源将覆盖其上方的音源，加载顺序是从上到下。
+在将音源添加到列表之前，请检查音源是否损坏，
+以避免随机崩溃/故障。
+
+支持以下格式：SF2、SF2PACK、SF3、SFZ</value>
+    <comment>The description in the SoundFont list editor.</comment>
+  </data>
+  <data name="SoundfontImportError" xml:space="preserve">
+    <value>这不是有效的音源！
+
+请选择一个音源，然后重试。</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="SoundfontManagerTitle" xml:space="preserve">
+    <value>音源/VST 管理器</value>
+    <comment>Title of the SoundFont list editor.</comment>
+  </data>
+  <data name="VSTHowDoTheyWork" xml:space="preserve">
+    <value>它们如何工作？
+
+效果器 1 将其效果应用于音频，然后将修改后的音频传递给效果器 2，
+然后效果器 2 将对效果器 3 执行相同操作，依此类推。
+
+这是一个链式系统。</value>
+    <comment>The description in the VST effects picker.</comment>
+  </data>
+  <data name="VSTInvalidCallError" xml:space="preserve">
+    <value>尝试加载 {0} 时出错。
+无法加载 VST。
+
+错误：
+{1} 
+
+此 VST 可能与本机 Windows 窗体系统不兼容。
+错误已复制到剪贴板。</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="VSTInvalidCallTitle" xml:space="preserve">
+    <value>无效的 VST 调用</value>
+    <comment>Title for "VSTInvalidCallError"</comment>
+  </data>
+  <data name="VSTManager" xml:space="preserve">
+    <value>VST 管理器</value>
+    <comment>Title of the VST effects picker.</comment>
+  </data>
+  <data name="VSTManagerButtonText" xml:space="preserve">
+    <value>打开 VST DSP 管理器</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="VSTUseText" xml:space="preserve">
+    <value>启用 VST 效果</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="BNPSel" xml:space="preserve">
+    <value>为音源选择了库和预设</value>
+    <comment>Title for "BankNPresetSel".</comment>
+  </data>
+  <data name="BNPSelDesc" xml:space="preserve">
+    <value>请选择一个库和一个预设，从 0 到 127。
+
+使用"库 0"和"预设 0"作为标准的"原声大钢琴"，
+或者如果您不知道应该使用哪一个。</value>
+    <comment>Description for "BankNPresetSel".</comment>
+  </data>
+  <data name="BNPSelHelp" xml:space="preserve">
+    <value>Src.：要导入的库/预设的源
+Des.：要分配给导入的库/预设。
+
+对于 SFZ 文件，请将 Src. 库和 Src. 预设保留为 0。</value>
+    <comment>Help text for "BankNPresetSel".</comment>
+  </data>
+  <data name="BNPSelWiki" xml:space="preserve">
+    <value>库/预设列表</value>
+    <comment>List of banks and presets from text file.</comment>
+  </data>
+  <data name="CancelBtn" xml:space="preserve">
+    <value>取消</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="ConfirmBtn" xml:space="preserve">
+    <value>确认</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="DesBank" xml:space="preserve">
+    <value>导入库的目标 ID：</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="DesPreset" xml:space="preserve">
+    <value>导入预设的目标 ID：</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="SrcBank" xml:space="preserve">
+    <value>要导入的库的源 ID：</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="SrcPreset" xml:space="preserve">
+    <value>要导入的预设的源 ID：</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="0Translators0" xml:space="preserve">
+    <value>简体中文汉化组</value>
+    <comment>You translated it! I think... If it says "KaleidonKep99", then you didn't.</comment>
+  </data>
+  <data name="AdvancedVoicesChannel" xml:space="preserve">
+    <value>通道 {0}：</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="AdvancedVoicesTitle" xml:space="preserve">
+    <value>活动复音数 - 高级（CPU 使用率：{0}%）</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="AppBusy" xml:space="preserve">
+    <value>应用程序尚未完成转换/播放 MIDI！
+您确定要退出吗？</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="AudioSettings" xml:space="preserve">
+    <value>音频设置</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="AutoResizeColumns" xml:space="preserve">
+    <value>调整列宽</value>
+    <comment>Let the converter automatically resize the columns.</comment>
+  </data>
+  <data name="BecomeAPatronTitle" xml:space="preserve">
+    <value>成为赞助者以保持项目活力</value>
+    <comment>Title for "BecomeAPatron"</comment>
+  </data>
+  <data name="ChannelsSettings" xml:space="preserve">
+    <value>通道设置</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="ChannelsSettingsAll" xml:space="preserve">
+    <value>全部</value>
+    <comment>The "All" name for the Channels Settings.</comment>
+  </data>
+  <data name="ChannelsSettingsChan" xml:space="preserve">
+    <value>通道 {0}</value>
+    <comment>The "Channel" name for the Channels Settings.</comment>
+  </data>
+  <data name="ConversionAborted" xml:space="preserve">
+    <value>转换已中止。</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="ConversionCompleted" xml:space="preserve">
+    <value>转换已完成。</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="CopiedToClipboardNotice" xml:space="preserve">
+    <value>错误已复制到剪贴板。</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="CopyErrorMessage" xml:space="preserve">
+    <value>将错误消息复制到剪贴板</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="EmptySlot" xml:space="preserve">
+    <value>空槽位</value>
+    <comment>No VST currently loaded here.</comment>
+  </data>
+  <data name="HeyYou" xml:space="preserve">
+    <value>嘿！</value>
+    <comment>Oh!</comment>
+  </data>
+  <data name="InvalidVSTLoaded" xml:space="preserve">
+    <value>{0} 不是有效的 VST 效果！
+请确保加载的是 VST 效果而不是 VST 乐器。
+
+如果您尝试使用 {1} VST，则需要使用 {1} 版本的 Keppy 的 MIDI 转换器。
+{2} 版本的 Keppy 的 MIDI 转换器不支持 {1} VST，反之亦然。</value>
+    <comment>The VST is invalid.</comment>
+  </data>
+  <data name="LegalWarningVSTi" xml:space="preserve">
+    <value>单击"是"，即表示您同意不滥用"VST 乐器"功能来创建、传播或提供利用 VST（"Visual Studio Technology"插件）中包含的受版权保护/受保护的样本或文件的任何内容。
+
+由此产生的文件可能包括但不限于：
+音源、VST 或任何其他侵犯版权的可用工具。
+
+简单地说，您不得使用此工具对受版权保护/商标/受保护的 VST（免费或付费）进行盗版，除非您获得开发人员的许可。
+您可以随意使用 VST 创建音频，但不得使用此导出功能从 VST 提取/"提取"样本。
+
+作者对此不承担任何法律责任。</value>
+    <comment>This is to prevent people from blaming me for violating the copyright, by allowing people to sample VSTs.
+I'm not responsible of what people do with the converter.</comment>
+  </data>
+  <data name="LoadVST" xml:space="preserve">
+    <value>加载</value>
+    <comment>Loads the VST.</comment>
+  </data>
+  <data name="MaxVoices" xml:space="preserve">
+    <value>最大复音数：</value>
+    <comment>The amount of voices allowed to be played at once.</comment>
+  </data>
+  <data name="MemoryAllocationConversion" xml:space="preserve">
+    <value>应用程序正在为转换过程分配内存。
+请稍候...</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="MemoryAllocationConversionVST" xml:space="preserve">
+    <value>应用程序正在为转换过程分配内存。
+被问到时编辑 VST DSP 设置。
+请稍候...</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="MemoryAllocationPlayback" xml:space="preserve">
+    <value>应用程序正在为预览分配内存。
+请稍候...</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="MemoryAllocationPlaybackVST" xml:space="preserve">
+    <value>应用程序正在为预览分配内存。
+被问到时编辑 VST DSP 设置。
+请稍候...</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="MIDITracks" xml:space="preserve">
+    <value>音轨</value>
+    <comment>How many tracks are present in the MIDI.</comment>
+  </data>
+  <data name="NotVerified" xml:space="preserve">
+    <value>未验证</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="OverrideLanguage" xml:space="preserve">
+    <value>覆盖默认 UI 语言</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="PatreonBecomeOne" xml:space="preserve">
+    <value>成为赞助者</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="PatreonDesc" xml:space="preserve">
+    <value>这个项目不能仅靠下载来维持。
+
+我将无法永远保持这个程序的更新，这就是为什么成为赞助者可以帮助我改进其功能，也可以帮助我改进工作设备。
+
+成为赞助者是完全可选的，如果您不想再看到此对话框，只需单击"不再显示"。您仍然可以通过导航到"帮助 &gt; 成为赞助者"成为赞助者。
+
+预先感谢。</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="PatreonMaybeLater" xml:space="preserve">
+    <value>也许以后</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="PlaybackAborted" xml:space="preserve">
+    <value>播放已中止。</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="PlaybackCompleted" xml:space="preserve">
+    <value>播放已完成。</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="PlaybackStatusSlower" xml:space="preserve">
+    <value>已播放 MIDI 的 {0}。
+位置：{1} - {2}
+音符：{3} - {4}
+播放速度：（约慢 {5} 倍）</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="UnloadAllVSTs" xml:space="preserve">
+    <value>全部移除</value>
+    <comment>Unloads all the VSTs.</comment>
+  </data>
+  <data name="UnloadVST" xml:space="preserve">
+    <value>卸载</value>
+    <comment>Unloads the VST.</comment>
+  </data>
+  <data name="VSTiModeOn" xml:space="preserve">
+    <value>VSTi 模式已激活。</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="VSTiModeOnLegal" xml:space="preserve">
+    <value>VSTi 模式已激活。
+将不再显示法律警告。</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="VSTNameAndVersion" xml:space="preserve">
+    <value>{0} 由 {1} 制作（版本号：{2}）</value>
+    <comment>Shows you the name of the VST, the creator, and its version number.</comment>
+  </data>
+  <data name="Warning" xml:space="preserve">
+    <value>警告</value>
+    <comment>Warning!</comment>
+  </data>
+  <data name="ConversionText" xml:space="preserve">
+    <value>{0} | 转换 {1}...</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="Donate" xml:space="preserve">
+    <value>捐赠</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="CopyText" xml:space="preserve">
+    <value>复制</value>
+    <comment>Used when creating a copy of an existing file.</comment>
+  </data>
+  <data name="ParsingMIDIInfo" xml:space="preserve">
+    <value>正在解析 MIDI 信息...</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="ParsingMIDIInfoStatus" xml:space="preserve">
+    <value>已解析 {0} 个文件，共 {1} 个。
+请稍候...</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="SVDS" xml:space="preserve">
+    <value>跳过 VST DSP 设置</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="NA" xml:space="preserve">
+    <value>不可用</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="Unavailable" xml:space="preserve">
+    <value>不可用</value>
+  </data>
+  <data name="VSTiSettings" xml:space="preserve">
+    <value>VSTi 设置</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="CorruptedSetupDesc" xml:space="preserve">
+    <value>转换器的更新安装程序已损坏。
+无法安装更新！
+
+按"确定"继续。</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="CorruptedSetupTitle" xml:space="preserve">
+    <value>安装程序损坏</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="MissingTranslations" xml:space="preserve">
+    <value>某些语言可能尚不可用。</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="MTT" xml:space="preserve">
+    <value>最小化到系统托盘</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="SBIOMB" xml:space="preserve">
+    <value>显示气球/通知而不是消息框</value>
+  </data>
+  <data name="MinimizedToTray" xml:space="preserve">
+    <value>转换器已最小化到系统托盘。
+单击系统托盘上的图标可还原它。</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="SincInter" xml:space="preserve">
+    <value>启用 32 点 sinc 插值</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="ArgumentError" xml:space="preserve">
+    <value>无效参数</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="InvalidArg" xml:space="preserve">
+    <value>{0} 不是有效的命令行参数！
+单击"确定"继续。</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="SelectedSF" xml:space="preserve">
+    <value>选定的音源：
+{0}</value>
+    <comment>Selected SoundFont, in the BankNPresetSel window.</comment>
+  </data>
+  <data name="PreloadDefaultSF" xml:space="preserve">
+    <value>如果存在，始终预加载默认音源。</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="AFIT" xml:space="preserve">
+    <value>导出前显示忽略音轨对话框</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="HighestVel" xml:space="preserve">
+    <value>最高：</value>
+    <comment>Range of IgnoreNotes1.</comment>
+  </data>
+  <data name="IgnoreNotes1" xml:space="preserve">
+    <value>忽略两个速度值之间的音符</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="Limit88" xml:space="preserve">
+    <value>将音域限制为 88 键（不包括鼓声通道）</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="LowestVel" xml:space="preserve">
+    <value>最低：</value>
+    <comment>Range of IgnoreNotes1.</comment>
+  </data>
+  <data name="MIDIEventsSettings" xml:space="preserve">
+    <value>MIDI 事件设置</value>
+    <comment>Title of the groupbox.</comment>
+  </data>
+  <data name="TracksToIgnoreTitle" xml:space="preserve">
+    <value>您想忽略哪些音轨？</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="PreloadSamplesNotSF" xml:space="preserve">
+    <value>预加载所需的样本，而不是整个音源。</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="PreloadSamplesNotSFWarn" xml:space="preserve">
+    <value>预加载样本将强制转换器扫描整个 MIDI，以检查需要预加载哪些样本。
+此行为可能会导致转换器卡住检查数分钟甚至数小时，具体取决于 MIDI 和音源的大小。
+对于 Black MIDI 播放/转换，强烈建议不选中此选项。</value>
+  </data>
+  <data name="PreloadSFOfMIDI" xml:space="preserve">
+    <value>预加载与 MIDI 具有相同名称和路径的音源。</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="ParsingMIDIInfoInvalidOutcome" xml:space="preserve">
+    <value>在 {0} 个文件中，{1} 个有效，{2} 个无效。</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="ParsingMIDIInfoPrepare" xml:space="preserve">
+    <value>正在准备。
+请稍候...</value>
+    <comment>It's preparing the AddingMIDIs window for the process.</comment>
+  </data>
+  <data name="LinAttMod" xml:space="preserve">
+    <value>在音源调制包络中使用线性起音阶段。</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="LinDecVol" xml:space="preserve">
+    <value>在音量包络中使用线性衰减和释放阶段。</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+  <data name="NoteRampIn" xml:space="preserve">
+    <value>从不在音源中样本的起始处进行渐变。</value>
+    <comment>Self-explanatory.</comment>
+  </data>
+</root>
